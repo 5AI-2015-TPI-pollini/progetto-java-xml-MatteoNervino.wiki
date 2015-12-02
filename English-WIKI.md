@@ -17,3 +17,9 @@ Service offered by Google to convert each address or intrest point in geographic
 Meteorological site that given the coordinates allows to get weather conditions without paying.
 * <h5>Xpath 3.0:</h5>
 Language that allows to find nodes and informations contained in XML file.
+
+<br>
+<br>
+<div align="center">
+<a href="https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-MatteoNervino/wiki/Italian-WIKI"><img src="http://findicons.com/files/icons/662/world_flag/256/flag_of_italy.png" align="center" height="48" width="48"/></a> </div>     
+<h6 align="center">Go to italian WIKI</h6>
