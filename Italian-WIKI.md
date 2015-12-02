@@ -3,6 +3,7 @@
 
 Benvenuto sulla Wiki di MyWeather, il programma che sa dirti in tempo reale le condizioni climatiche di qualsiasi città, via o luogo di'interesse.
 
+
 ###Come funziona?
 Il programma è sviluppato in Java ed utilizza le API di Geocoding fornite da Google e quelle di OpenWeather.
 MyWeather una volta ricevuto l'input con la località dall'utente si collega al servizio di Google dal quale scarica un file di tipo XML e tramite la libreria XPath ricava le informazioni contenute in esso. Una volta estrapolati i dati il programma invia una richiesta a OpenWeather contenente longitudine e latitudine della posizione scelta il quale a sua volta restituisce un file XML contenente le condizioni meteorologiche. Infine viene utilizzato di nuovo la libreria XPath sul documento appena scaricato per ottenere le informazioni necessarie le quali verranno mostrate a schermo.
