@@ -1,4 +1,4 @@
-#MyWeather - Wiki <a href="https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-MatteoNervino/wiki/English-WIKI"><img src="https://cdn2.iconfinder.com/data/icons/world-flag-icons/128/Flag_of_United_Kingdom.png" align="right" height="48" width="48"/></a>
+#MyWeather - Wiki <img src="https://cdn2.iconfinder.com/data/icons/world-flag-icons/128/Flag_of_United_Kingdom.png" align="right" height="48" width="48"/>
 Welcome on the wiki of MyWeather, the app that can tell you right away what is the weather like in each city, street or point of interest.
 
 ###How does it work?
