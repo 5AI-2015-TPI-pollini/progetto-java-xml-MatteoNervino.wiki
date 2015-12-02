@@ -19,4 +19,4 @@ Servizio offerto da Google per convertire un qualsiasi indirizzo o punto d'inter
 * <h5>OpenWeather API:</h5>
 Sito meteorologico che, date le coordinate, permette in modo gratuito di ottenere le condizioni meteo di un qualsiasi luogo.
 * <h5>Xpath 3.0:</h5>
-Linguaggio che permette di individuare i nodi e le informazioni in esso contenute in un file XML.
+Linguaggio che permette di individuare nodi e informazioni contenute in un file XML.
