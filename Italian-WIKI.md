@@ -1,5 +1,5 @@
 
-#MyWeather - Wiki <a href="https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-MatteoNervino/wiki/English-WIKI"><img src="https://cdn2.iconfinder.com/data/icons/world-flag-icons/128/Flag_of_United_Kingdom.png" align="right" height="48" width="48"/></a>
+#MyWeather - Wiki <img src="http://findicons.com/files/icons/662/world_flag/256/flag_of_italy.png" align="right" height="48" width="48"/>
 
 Benvenuto sulla Wiki di MyWeather, il programma che sa dirti in tempo reale le condizioni climatiche di qualsiasi città, via o punto di'interesse.
 
