@@ -11,6 +11,11 @@ L'interazione con l'utente avviene attraverso un interfaccia grafica basilare sv
 ###Servizi Utilizzati
 * <h5>NetBeans 8.02:</h5>
 Utilizzato come ambiente di sviluppo, è un software distribuito dalla Oracle che permette di programmare in piu' linguaggi.
-* <h5>Scene Builder 8.0.0:
-Software utilizzato per creare l'interfaccia grafica in modo piu' semplice e immediato
-* <h5>
+* <h5>Scene Builder 8.0.0:</h5>
+Software utilizzato per creare l'interfaccia grafica in modo piu' semplice e immediato.
+* <h5>Google Maps Geocoding:</h5>
+Servizio offerto da Google per convertire un qualsiasi indirizzo o punto d'interesse in coordinate geografiche(latitudine e longitudine).
+* <h5>OpenWeather API</h5>
+Sito meteorologico che, date le coordinate, permette in modo gratuito di ottenere le condizioni meteo di un qualsiasi luogo.
+* <h5>Xpath 3.0</h5>
+Linguaggio che permette di individuare i nodi e le informazioni in esso contenute in un file XML.
