@@ -16,7 +16,7 @@ Utilizzato come ambiente di sviluppo, è un software distribuito dalla Oracle ch
 Software utilizzato per creare l'interfaccia grafica in modo piu' semplice e immediato.
 * <h5>Google Maps Geocoding:</h5>
 Servizio offerto da Google per convertire un qualsiasi indirizzo o punto d'interesse in coordinate geografiche(latitudine e longitudine).
-* <h5>OpenWeather API</h5>
+* <h5>OpenWeather API:</h5>
 Sito meteorologico che, date le coordinate, permette in modo gratuito di ottenere le condizioni meteo di un qualsiasi luogo.
-* <h5>Xpath 3.0</h5>
+* <h5>Xpath 3.0:</h5>
 Linguaggio che permette di individuare i nodi e le informazioni in esso contenute in un file XML.
