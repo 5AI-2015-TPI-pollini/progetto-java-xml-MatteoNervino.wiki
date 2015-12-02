@@ -20,3 +20,9 @@ Servizio offerto da Google per convertire un qualsiasi indirizzo o punto d'inter
 Sito meteorologico che, date le coordinate, permette in modo gratuito di ottenere le condizioni meteo di un qualsiasi luogo.
 * <h5>Xpath 3.0:</h5>
 Linguaggio che permette di individuare nodi e informazioni contenute in un file XML.
+
+<br>
+<br>
+<div align="center">
+<a href="https://github.com/5AI-2015-TPI-pollini/progetto-java-xml-MatteoNervino/wiki/English-WIKI"><img src="https://cdn2.iconfinder.com/data/icons/world-flag-icons/128/Flag_of_United_Kingdom.png" align="center" height="48" width="48"/></a> </div>     
+<h6 align="center">Vai alla WIKI in inglese</h6>
